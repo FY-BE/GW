@@ -54,7 +54,7 @@ export const ProductDetailPage: React.FC = () => {
                   alt={t(product.name)}
                   model={product.model}
                   darkFrame={currentDarkFrame}
-                  imageFit={product.imageFit}
+                  imageFit={currentDarkFrame ? 'contain' : product.imageFit}
                   className="aspect-[4/3]"
                 />
               </div>
@@ -76,7 +76,7 @@ export const ProductDetailPage: React.FC = () => {
                         <img
                           src={g.src}
                           alt={t(g.caption)}
-                          className="h-full w-full object-cover"
+                          className="h-full w-full object-contain"
                         />
                       </div>
                       <div className="mt-1.5 text-[11px] font-medium text-[#374151]">

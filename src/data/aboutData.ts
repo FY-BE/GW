@@ -31,7 +31,7 @@ export const ABOUT_ANCHORS = [
 export const ABOUT_INTRO = {
   lead: {
     zh: '杭州启真传感科技有限公司成立于 2026 年 4 月，坐落于杭州市西湖区紫金创业园，是以浙江大学机械工程学院赵朋教授团队多年科研成果为基础进行产业转化而成立的高新技术企业。',
-    en: 'Founded in April 2026 at Zijin Chuangye Park in Hangzhou, Hangzhou Qizhen Sensor Technology Co., Ltd. is a high-tech spin-off commercializing core research from Prof. Peng Zhao’s team at the School of Mechanical Engineering, Zhejiang University.',
+    en: "Founded in April 2026 at Zijin Chuangye Park in Hangzhou, Hangzhou Qizhen Sensor Technology Co., Ltd. is a high-tech spin-off commercializing core research from Prof. Peng Zhao's team at the School of Mechanical Engineering, Zhejiang University.",
   },
   body1: {
     zh: '公司聚焦注塑机、压铸机、挤压机及高端工业母机核心力学参数监测长期依赖进口传感器与传统应变片的行业痛点，构建从底层传感硬件、边缘高速采集解算到智能健康诊断的全栈自主研发能力。',

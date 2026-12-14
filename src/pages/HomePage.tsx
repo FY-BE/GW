@@ -117,11 +117,11 @@ export const HomePage: React.FC = () => {
                 className="rounded-2xl bg-[#F5F5F7] border border-gray-200/70 p-5 flex flex-col justify-between"
               >
                 <div>
-                  <div className="aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#05070B]">
+                  <div className="aspect-video w-full overflow-hidden rounded-xl bg-black">
                     <img
                       src={card.image}
                       alt={t(card.title)}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-contain"
                     />
                   </div>
                   <div className="mt-5 text-[11px] font-semibold tracking-[0.14em] uppercase text-[#0052CC]">

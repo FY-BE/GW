@@ -32,7 +32,7 @@ export const AboutPage: React.FC = () => {
       {/* 二级锚点栏（对标 EFL #about1 - #about5 结构） */}
       <div className="sticky top-[72px] z-30 border-b border-gray-200/80 bg-white/95 backdrop-blur">
         <div className="mx-auto max-w-site px-4 sm:px-6 lg:px-10">
-          <div className="flex items-center gap-6 overflow-x-auto py-3 text-sm">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-6 py-3 text-sm">
             {ABOUT_ANCHORS.map((anc) => (
               <a
                 key={anc.id}

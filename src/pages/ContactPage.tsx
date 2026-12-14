@@ -116,7 +116,7 @@ export const ContactPage: React.FC = () => {
                   </div>
                   <p className="text-xs text-[#4B5563] leading-relaxed">
                     {lang === 'zh'
-                      ? '扫码添加赵经理微信，快速预约设备样机试用与参数方案评估。'
+                      ? '扫码添加赵经理微信，预约样机试用与选型评估。'
                       : 'Scan to reach Manager Zhao directly for hardware demos and evaluation.'}
                   </p>
                 </div>

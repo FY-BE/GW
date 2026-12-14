@@ -37,8 +37,8 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     document.title =
       lang === 'zh'
-        ? `${SITE_INFO.companyZh} | 工业母机超声力智能监测与AI智控系统 | zjuqz.com`
-        : `${SITE_INFO.companyEn} | Ultrasonic Force Intelligence & AI Monitoring | zjuqz.com`;
+        ? `${SITE_INFO.companyZh} | CM-Link / UCM 锁模力在线监测系统 | zjuqz.com`
+        : `${SITE_INFO.companyEn} | CM-Link / UCM Clamping Force Monitoring | zjuqz.com`;
   }, [lang]);
 
   return (
